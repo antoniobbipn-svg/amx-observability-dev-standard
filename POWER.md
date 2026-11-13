@@ -18,6 +18,10 @@ keywords:
 
 ## Onboarding
 
+### Paso 0: Base recomendada (no bloqueante)
+
+Este power se apoya en `amx-core-dev-standard` (reglas de trabajo y `{workspace}-knowledge`). Si no está instalado, sugiere al usuario instalarlo, pero continúa sin bloquear si decide no hacerlo.
+
 <!-- TODO: pasos de primera activación del power. -->
 
 ## Cuándo cargar cada steering
@@ -30,3 +34,4 @@ keywords:
 
 - **Nombre:** amx-observability-dev-standard
 - **Ámbito:** interno Canales Digitales AMX
+- **Base deseable:** `amx-core-dev-standard`
